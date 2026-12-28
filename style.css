@@ -35,3 +35,11 @@ input[type=search] { width: 100%; font: inherit; padding: 9px 12px; border: 2px 
 .topic ol { padding-left: 2.4em; }
 .topic small { color: #777; font-weight: normal; }
 @media (max-width: 500px) { body { font-size: 16px; } main { padding: 14px 12px 40px; } }
+.choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 24px; }
+.choice { display: flex; flex-direction: column; gap: 6px; padding: 28px 22px; border: 2px solid var(--board); border-radius: 8px; background: var(--soft); text-decoration: none; }
+.choice strong { font-size: 1.4rem; }
+.choice span { color: #111; }
+.choice small { color: #666; }
+.choice:hover, .choice:focus-visible { background: #e2ece5; }
+.box.entry > h3 { font-weight: bold; }
+.row { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; align-items: center; margin: 12px 0; }

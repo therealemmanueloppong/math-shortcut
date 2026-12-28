@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="36.77pt" height="40.669pt" viewBox="0 0 36.77 40.669">
+<defs>
+<g>
+<g id="glyph-0-0">
+<path d="M 7.8125 -3.671875 C 7.8125 -5.875 6.171875 -7.640625 4.203125 -7.640625 C 2.265625 -7.640625 0.609375 -5.90625 0.609375 -3.671875 C 0.609375 -1.453125 2.28125 0.234375 4.203125 0.234375 C 6.171875 0.234375 7.8125 -1.484375 7.8125 -3.671875 Z M 6.6875 -3.828125 C 6.6875 -0.953125 5.203125 -0.046875 4.21875 -0.046875 C 3.171875 -0.046875 1.71875 -1 1.71875 -3.828125 C 1.71875 -6.625 3.296875 -7.359375 4.203125 -7.359375 C 5.140625 -7.359375 6.6875 -6.59375 6.6875 -3.828125 Z M 6.6875 -3.828125 "/>
+</g>
+</g>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 0.0351562 16 L 36.507812 16 L 36.507812 40.339844 L 0.0351562 40.339844 Z M 0.0351562 16 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 6 3 L 36.507812 3 L 36.507812 28 L 6 28 Z M 6 3 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.000269616 -0.00161316 L 28.341822 16.364891 " transform="matrix(0.991927, 0, 0, -0.991927, 6.219017, 38.166369)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#glyph-0-0" x="2.011264" y="9.430248"/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 28.341822 16.364891 L 5.969803 29.281671 " transform="matrix(0.991927, 0, 0, -0.991927, 6.219017, 38.166369)"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.000269616 26.977916 L -0.000269616 -0.00161316 " transform="matrix(0.991927, 0, 0, -0.991927, 6.219017, 38.166369)"/>
+</svg>

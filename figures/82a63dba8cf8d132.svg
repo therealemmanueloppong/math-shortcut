@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174.44pt" height="57.033pt" viewBox="0 0 174.44 57.033">
+<defs>
+<g>
+<g id="glyph-0-0">
+<path d="M 7.734375 -3.640625 C 7.734375 -5.828125 6.125 -7.5625 4.171875 -7.5625 C 2.25 -7.5625 0.59375 -5.84375 0.59375 -3.640625 C 0.59375 -1.4375 2.25 0.234375 4.171875 0.234375 C 6.125 0.234375 7.734375 -1.46875 7.734375 -3.640625 Z M 6.640625 -3.796875 C 6.640625 -0.9375 5.15625 -0.046875 4.171875 -0.046875 C 3.140625 -0.046875 1.703125 -0.984375 1.703125 -3.796875 C 1.703125 -6.5625 3.28125 -7.296875 4.171875 -7.296875 C 5.09375 -7.296875 6.640625 -6.53125 6.640625 -3.796875 Z M 6.640625 -3.796875 "/>
+</g>
+</g>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 1.179688 32 L 37 32 L 37 56.082031 L 1.179688 56.082031 Z M 1.179688 32 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 25 32 L 65 32 L 65 56.082031 L 25 56.082031 Z M 25 32 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 53 32 L 93 32 L 93 56.082031 L 53 56.082031 Z M 53 32 "/>
+</clipPath>
+<clipPath id="clip-3">
+<path clip-rule="nonzero" d="M 81 32 L 121 32 L 121 56.082031 L 81 56.082031 Z M 81 32 "/>
+</clipPath>
+<clipPath id="clip-4">
+<path clip-rule="nonzero" d="M 109 32 L 149 32 L 149 56.082031 L 109 56.082031 Z M 109 32 "/>
+</clipPath>
+<clipPath id="clip-5">
+<path clip-rule="nonzero" d="M 137 32 L 172.710938 32 L 172.710938 56.082031 L 137 56.082031 Z M 137 32 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00167515 0.000901943 L 28.341353 16.363551 " transform="matrix(0.983328, 0, 0, -0.983328, 3.33429, 53.926668)"/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 28.341353 16.363551 L 56.685004 0.000901943 " transform="matrix(0.983328, 0, 0, -0.983328, 3.33429, 53.926668)"/>
+</g>
+<g clip-path="url(#clip-2)">
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 56.685004 0.000901943 L 85.028655 16.363551 " transform="matrix(0.983328, 0, 0, -0.983328, 3.33429, 53.926668)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#glyph-0-0" x="82.772409" y="9.349479"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 84.031562 16.363551 L 84.031562 43.340668 " transform="matrix(0.983328, 0, 0, -0.983328, 3.33429, 53.926668)"/>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 86.025748 16.363551 L 86.025748 43.340668 " transform="matrix(0.983328, 0, 0, -0.983328, 3.33429, 53.926668)"/>
+<g clip-path="url(#clip-3)">
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 85.028655 16.363551 L 113.372306 0.000901943 " transform="matrix(0.983328, 0, 0, -0.983328, 3.33429, 53.926668)"/>
+</g>
+<g clip-path="url(#clip-4)">
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 113.372306 0.000901943 L 141.715957 16.363551 " transform="matrix(0.983328, 0, 0, -0.983328, 3.33429, 53.926668)"/>
+</g>
+<g clip-path="url(#clip-5)">
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 141.715957 16.363551 L 170.059608 0.000901943 " transform="matrix(0.983328, 0, 0, -0.983328, 3.33429, 53.926668)"/>
+</g>
+</svg>

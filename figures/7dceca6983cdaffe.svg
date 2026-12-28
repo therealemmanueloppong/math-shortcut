@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="55.805pt" height="55.805pt" viewBox="0 0 55.805 55.805">
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 16 0 L 55.609375 0 L 55.609375 22 L 16 22 Z M 16 0 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 34 0 L 55.609375 0 L 55.609375 40 L 34 40 Z M 34 0 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 34 16 L 55.609375 16 L 55.609375 55.609375 L 34 55.609375 Z M 34 16 "/>
+</clipPath>
+<clipPath id="clip-3">
+<path clip-rule="nonzero" d="M 31 17 L 55.609375 17 L 55.609375 53 L 31 53 Z M 31 17 "/>
+</clipPath>
+<clipPath id="clip-4">
+<path clip-rule="nonzero" d="M 16 34 L 55.609375 34 L 55.609375 55.609375 L 16 55.609375 Z M 16 34 "/>
+</clipPath>
+<clipPath id="clip-5">
+<path clip-rule="nonzero" d="M 0 34 L 40 34 L 40 55.609375 L 0 55.609375 Z M 0 34 "/>
+</clipPath>
+<clipPath id="clip-6">
+<path clip-rule="nonzero" d="M 2 31 L 38 31 L 38 55.609375 L 2 55.609375 Z M 2 31 "/>
+</clipPath>
+<clipPath id="clip-7">
+<path clip-rule="nonzero" d="M 0 16 L 22 16 L 22 55.609375 L 0 55.609375 Z M 0 16 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00115429 25.510861 L 18.038224 18.035613 " transform="matrix(0.996518, 0, 0, -0.996518, 27.805838, 27.804841)"/>
+</g>
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 1.072898 20.46203 L 13.698895 15.228964 " transform="matrix(0.996518, 0, 0, -0.996518, 27.805838, 27.804841)"/>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 18.038224 18.035613 L 25.513473 0.000154287 " transform="matrix(0.996518, 0, 0, -0.996518, 27.805838, 27.804841)"/>
+</g>
+<g clip-path="url(#clip-2)">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 25.513473 0.000154287 L 18.038224 -18.035304 " transform="matrix(0.996518, 0, 0, -0.996518, 27.805838, 27.804841)"/>
+</g>
+<g clip-path="url(#clip-3)">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 20.460722 -1.069978 L 15.231576 -13.699895 " transform="matrix(0.996518, 0, 0, -0.996518, 27.805838, 27.804841)"/>
+</g>
+<g clip-path="url(#clip-4)">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 18.038224 -18.035304 L -0.00115429 -25.510553 " transform="matrix(0.996518, 0, 0, -0.996518, 27.805838, 27.804841)"/>
+</g>
+<g clip-path="url(#clip-5)">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00115429 -25.510553 L -18.036613 -18.035304 " transform="matrix(0.996518, 0, 0, -0.996518, 27.805838, 27.804841)"/>
+</g>
+<g clip-path="url(#clip-6)">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -1.071287 -20.461722 L -13.701204 -15.228656 " transform="matrix(0.996518, 0, 0, -0.996518, 27.805838, 27.804841)"/>
+</g>
+<g clip-path="url(#clip-7)">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -18.036613 -18.035304 L -25.511861 0.000154287 " transform="matrix(0.996518, 0, 0, -0.996518, 27.805838, 27.804841)"/>
+</g>
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -25.511861 0.000154287 L -18.036613 18.035613 " transform="matrix(0.996518, 0, 0, -0.996518, 27.805838, 27.804841)"/>
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -20.459111 1.070287 L -15.229964 13.700204 " transform="matrix(0.996518, 0, 0, -0.996518, 27.805838, 27.804841)"/>
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -18.036613 18.035613 L -0.00115429 25.510861 " transform="matrix(0.996518, 0, 0, -0.996518, 27.805838, 27.804841)"/>
+</svg>
