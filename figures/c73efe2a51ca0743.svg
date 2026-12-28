@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="95.491pt" height="103.995pt" viewBox="0 0 95.491 103.995">
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 0 0.273438 L 94.984375 0.273438 L 94.984375 103.71875 L 0 103.71875 Z M 0 0.273438 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 0 59 L 94.984375 59 L 94.984375 93 L 0 93 Z M 0 59 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 19 0.273438 L 76 0.273438 L 76 71 L 19 71 Z M 19 0.273438 "/>
+</clipPath>
+</defs>
+<path fill-rule="nonzero" fill="rgb(94.509888%, 96.076965%, 94.900513%)" fill-opacity="1" d="M 2.378906 87.242188 L 47.492188 101.339844 L 92.605469 87.242188 L 47.492188 2.652344 Z M 2.378906 87.242188 "/>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000586642 -0.00155385 L 45.354337 -14.174355 L 90.708088 -0.00155385 L 45.354337 85.039183 Z M 0.000586642 -0.00155385 " transform="matrix(0.994698, 0, 0, -0.994698, 2.378323, 87.240642)"/>
+</g>
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 45.354337 -14.174355 L 45.354337 85.039183 " transform="matrix(0.994698, 0, 0, -0.994698, 2.378323, 87.240642)"/>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.98883 2.98883" stroke-miterlimit="10" d="M 0.000586642 -0.00155385 L 22.679425 22.677285 L 68.033176 22.677285 L 90.708088 -0.00155385 " transform="matrix(0.994698, 0, 0, -0.994698, 2.378323, 87.240642)"/>
+</g>
+<g clip-path="url(#clip-2)">
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.98883 2.98883" stroke-miterlimit="10" d="M 22.679425 22.677285 L 45.354337 85.039183 L 68.033176 22.677285 " transform="matrix(0.994698, 0, 0, -0.994698, 2.378323, 87.240642)"/>
+</g>
+</svg>

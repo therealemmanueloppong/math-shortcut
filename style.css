@@ -1,0 +1,37 @@
+:root { --board: #14532d; --soft: #f1f5f2; --trap: #9f1239; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 Georgia, "Times New Roman", serif; color: #111; background: #fff; }
+header { background: var(--board); padding: 12px 20px; }
+header a { color: #fff; font-weight: bold; text-decoration: none; }
+main { max-width: 780px; margin: 0 auto; padding: 20px 18px 60px; }
+h1 { line-height: 1.25; margin: 8px 0 18px; }
+h2 { font-size: 1.2rem; margin: 30px 0 10px; }
+h3 { font-size: 1rem; margin: 0; }
+a { color: var(--board); }
+.part { color: var(--board); font-size: .9rem; margin: 0; }
+.box { border: 1px solid var(--board); border-radius: 4px; margin: 16px 0; overflow: hidden; }
+.box > h3 { background: var(--board); color: #fff; padding: 5px 12px; }
+.box > div { background: var(--soft); padding: 8px 12px; }
+.box.trap { border-color: var(--trap); }
+.box.trap > h3 { background: var(--trap); }
+.box.trap > div { background: #fff; }
+.box.symbols { border-color: #bbb; font-size: .88rem; }
+.box.symbols > h3 { background: #ededed; color: #111; font-size: .88rem; }
+.box.symbols > div { background: #fff; }
+u { text-underline-offset: 3px; }
+.answer { display: inline-block; border: 1px solid #111; padding: 1px 8px; max-width: 100%; }
+ol.steps { list-style: none; padding-left: 0; counter-reset: step; }
+ol.steps > li { counter-increment: step; margin-bottom: 8px; }
+ol.steps > li::before { content: "Step " counter(step) ". "; font-weight: bold; }
+.center { text-align: center; }
+.flushright { text-align: right; }
+.scroll, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+table { margin: 8px auto; border-collapse: collapse; }
+td { padding: 3px 9px; text-align: center; vertical-align: middle; }
+table.grid td { border: 1px solid #999; }
+img.fig { max-width: 100%; height: auto; vertical-align: middle; }
+nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 40px; border-top: 1px solid #ddd; padding-top: 14px; }
+input[type=search] { width: 100%; font: inherit; padding: 9px 12px; border: 2px solid var(--board); border-radius: 4px; }
+.topic ol { padding-left: 2.4em; }
+.topic small { color: #777; font-weight: normal; }
+@media (max-width: 500px) { body { font-size: 16px; } main { padding: 14px 12px 40px; } }
